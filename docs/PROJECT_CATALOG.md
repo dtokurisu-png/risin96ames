@@ -1,0 +1,39 @@
+# Rising Games (R96) · Catálogo maestro de proyectos
+
+**Nexo Group — 15 de diciembre de 2026**
+
+Registro permanente de los ocho videojuegos identificados y ratificados en la conversación del 15 de diciembre de 2026. No constituye un orden de producción ni sustituye los documentos de diseño existentes. Si se recuperan registros anteriores, integrarlos sin eliminar conceptos aprobados.
+
+| ID de catálogo | Proyecto | Género / concepto | Situación |
+|---|---|---|---|
+| 01 | R.O.K. | Combate estratégico, cartas, Kásters e invocaciones en tiempo real | En desarrollo |
+| 02 | Wildtrap | Crianza y cuidado de guardianes, aventura y combate | En desarrollo |
+| 03 | Duel of Conquerors | Estrategia y conquista territorial | Proyecto futuro |
+| 04 | Juego del restaurante | Simulación culinaria y gestión | Proyecto futuro; nombre pendiente de recuperar |
+| 05 | Juego del Coliseo | Gladiadores, combate y exploración regional | Proyecto futuro; nombre pendiente de recuperar |
+| 06 | Juego de imperios | Construcción de civilizaciones, asentamientos y conquista; referencia Clash of Clans | Proyecto futuro; nombre pendiente de recuperar |
+| 07 | Juego de boxeo | Simulación deportiva y modo carrera | Proyecto futuro; nombre definitivo pendiente de confirmar |
+| 08 | Juego de supervivencia | Supervivencia | Proyecto futuro; nombre y diseño original pendientes de recuperar |
+
+## Referencias y conceptos recuperados
+
+- **R.O.K.**: [juego original / Lite](https://github.com/dtokurisu-png/rok-lirte-html) y [estudio y prototipo 3D](https://github.com/dtokurisu-png/rok-3d-test). Son variantes del mismo proyecto, no juegos adicionales.
+- **Wildtrap**: [repositorio](https://github.com/dtokurisu-png/wildtrap). Juego para niños: los guardianes se derrotan, no se matan.
+- **Duel of Conquerors**: reconsiderar la representación del mapa mediante relieve 3D, tomando como referencia visual el mapa de campaña de Total War: Shogun 2.
+- **Restaurante**: ingredientes, platos, guarniciones, estados de cocción y presentación. Evaluar composición modular de alimentos 3D para evitar sprites completos por combinación.
+- **Coliseo**: combate en tiempo real; residencia del gladiador, herrería, equipamiento y regiones de exploración independientes para obtener recursos de criaturas y del entorno. No requiere un mundo abierto continuo.
+- **Imperios**: concepto de construcción de imperios combinado con elementos de Clash of Clans.
+- **Boxeo**: modo carrera; una historia plantea un joven rescatado de la calle por un entrenador, ascenso entre divisiones, unificación de campeonatos y enfrentamiento con el campeón de peso pesado, que resulta ser su padre.
+- **Supervivencia**: proyecto confirmado por el usuario. No se han recuperado aún sus mecánicas originales; no dar por aprobadas nuevas mecánicas por inferencia.
+
+## Revisión técnica transversal
+
+Reevaluar los proyectos inicialmente concebidos en 2D/2.5D con sprites a partir de la experiencia en producción de modelos 3D low poly, GLB, materiales, animaciones y composición modular. Se podrán conservar cámaras fijas, ortográficas o jugabilidad 2D/2.5D según el proyecto. La migración, motor, alcance, prioridades y decisiones específicas requieren validación individual; no se declara una migración ejecutada.
+
+## Mantenimiento del catálogo
+
+- Mantener este archivo como punto de referencia del portafolio de Rising Games.
+- Añadir nuevos proyectos y enlaces a sus diseños o repositorios cuando se confirmen.
+- Conservar nombres provisionales hasta recuperar o aprobar los definitivos.
+- No interpretar los ID como prioridad de desarrollo.
+- No eliminar entradas sin decisión expresa; el historial de Git registra los cambios.
