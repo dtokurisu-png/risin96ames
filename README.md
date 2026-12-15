@@ -1,5 +1,9 @@
 # Rising Games · Nexo Group
 
+## Catálogo de videojuegos
+
+- [Catálogo maestro de proyectos R96](docs/PROJECT_CATALOG.md): registro de videojuegos en desarrollo y futuros.
+
 Decisión vigente 2026-10-06: cuenta universal Nexo para todos los productos. Sustituye la separación de cuentas solicitada anteriormente. La identidad es Wix Members del sitio Nexo; los permisos de cada producto se autorizan en backend de forma independiente.
 
 ## Acceso 4.0.0
