@@ -18,7 +18,7 @@ Registro permanente de los ocho videojuegos identificados y ratificados en la co
 ## Referencias y conceptos recuperados
 
 - **R.O.K.**: [juego original / Lite](https://github.com/dtokurisu-png/rok-lirte-html) y [estudio y prototipo 3D](https://github.com/dtokurisu-png/rok-3d-test). Son variantes del mismo proyecto, no juegos adicionales.
-- **Wildtrap**: [repositorio](https://github.com/dtokurisu-png/wildtrap). Juego para niños: los guardianes se derrotan, no se matan. [Actividades, patio y minijuegos multijugador — dirección recreativa vigente](games/wildtrap/ACTIVIDADES_MINIJUEGOS_MULTIPLAYER_V0_1.md).
+- **Wildtrap**: [repositorio](https://github.com/dtokurisu-png/wildtrap). Juego para niños: los guardianes se derrotan, no se matan. [Recreación del patio, defensa individual y copas — dirección vigente v0.2](games/wildtrap/RECREACION_PATIO_Y_COPAS_V0_2.md); [registro anterior v0.1](games/wildtrap/ACTIVIDADES_MINIJUEGOS_MULTIPLAYER_V0_1.md).
 - **Duel of Conquerors**: reconsiderar la representación del mapa mediante relieve 3D, tomando como referencia visual el mapa de campaña de Total War: Shogun 2.
 - **Restaurante**: ingredientes, platos, guarniciones, estados de cocción y presentación. Evaluar composición modular de alimentos 3D para evitar sprites completos por combinación.
 - **Coliseo**: combate en tiempo real; residencia del gladiador, herrería, equipamiento y regiones de exploración independientes para obtener recursos de criaturas y del entorno. No requiere un mundo abierto continuo.
