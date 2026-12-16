@@ -70,3 +70,6 @@ No penalizar con pérdida permanente de muebles, guardianes, amistad ni cultivos
 - Patio/sector forestal se instancia temporalmente en competitivo; capas de elementos que ocultan decoración y agregan obstáculos, cuadrículas, pistas y metas, sin borrar el patio persistente. Rutas fijas o variantes por semilla; igualdad de reglas y geometría para todos; validar spawns y accesibilidad. El juego libre usa el patio persistente, no copia competitiva; separar datos, eventos y recompensas.
 - Copa de 3/5 rondas y puntuación de v0.1 como propuestas; selección manual o sorteo, seis plazas, bots de sustitución. El servidor valida partidas y recompensas; salas privadas, invitaciones autorizadas, comunicación infantil predefinida, bloqueo/reporte, sin compras de ventaja. Bots reconocibles, ajustables, sin velocidad imposible. Probar PC y Android.
 - No se ha editado el código Godot ni construido minijuegos. Los nombres y selección de diez son propuestas, no decisiones irrevocables.
+
+## Ampliaciones candidatas
+- [Mario Party: 20 candidatos adicionales](REFERENCIAS_MARIO_PARTY_V0_1.md). Total competitivo ampliado: 53 candidatos, sin alterar los diez iniciales.
