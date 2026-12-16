@@ -2,7 +2,7 @@
 
 **Nexo Group — 15 de diciembre de 2026**
 
-Registro permanente de los ocho videojuegos identificados y ratificados en la conversación del 15 de diciembre de 2026. No constituye un orden de producción ni sustituye los documentos de diseño existentes. Si se recuperan registros anteriores, integrarlos sin eliminar conceptos aprobados.
+Registro permanente de los videojuegos identificados y ratificados el 15 de diciembre de 2026, ampliado al recuperar La Convergencia del archivo histórico. No constituye un orden de producción ni sustituye los documentos de diseño existentes. Si se recuperan registros anteriores, integrarlos sin eliminar conceptos aprobados.
 
 | ID de catálogo | Proyecto | Género / concepto | Situación |
 |---|---|---|---|
@@ -13,7 +13,8 @@ Registro permanente de los ocho videojuegos identificados y ratificados en la co
 | 05 | Juego del Coliseo | Gladiadores, combate y exploración regional | Proyecto futuro; nombre pendiente de recuperar |
 | 06 | Juego de imperios | Construcción de civilizaciones, asentamientos y conquista; referencia Clash of Clans | Proyecto futuro; nombre pendiente de recuperar |
 | 07 | Juego de boxeo | Simulación deportiva y modo carrera | Proyecto futuro; nombre definitivo pendiente de confirmar |
-| 08 | Juego de supervivencia | Supervivencia | Proyecto futuro; nombre y diseño original pendientes de recuperar |
+| 08 | Juego de supervivencia | Supervivencia | Proyecto futuro; nombre y diseño original pendientes de confirmar |
+| 09 | La Convergencia (6v6) | PvP de objetivos convergentes hacia un núcleo central; 1v1 → 3v3 → 6v6 | Proyecto futuro; diseño original recuperado |
 
 ## Referencias y conceptos recuperados
 
@@ -25,6 +26,10 @@ Registro permanente de los ocho videojuegos identificados y ratificados en la co
 - **Imperios**: concepto de construcción de imperios combinado con elementos de Clash of Clans.
 - **Boxeo**: modo carrera; una historia plantea un joven rescatado de la calle por un entrenador, ascenso entre divisiones, unificación de campeonatos y enfrentamiento con el campeón de peso pesado, que resulta ser su padre.
 - **Supervivencia**: proyecto confirmado por el usuario. No se han recuperado aún sus mecánicas originales; no dar por aprobadas nuevas mecánicas por inferencia.
+
+- **La Convergencia**: [documento original recuperado](games/convergencia-6v6/CONCEPTO_PVP_VERTICAL_SLICE_2026.md), revisión del 8 de noviembre de 2026, cuyo origen se remonta a agosto de 2026 según el documento. Seis zonas exteriores, dos nexos intermedios y un núcleo central; objetivos que convergen hacia el centro, sin carriles ni torres clásicos; progresión 1v1 → 3v3 → 6v6. Proyecto independiente de R.O.K. y Wildtrap. La vertical slice de artefacto transportable es una propuesta derivada, no reemplaza el diseño original.
+
+- **Archivo histórico de cartera**: [GAME_PORTFOLIO_2026.md](games/GAME_PORTFOLIO_2026.md). Incluye MiniMundos, RING: LEGACY, WILDBOUND: The Lost Frontier y otros candidatos; revisar correspondencias y vigencia antes de fusionar, duplicar o descartar entradas del catálogo actual.
 
 ## Revisión técnica transversal
 
